@@ -1,4 +1,11 @@
 -------------------------------------------------------------------
+Wed Sep 30 12:42:53 UTC 2026 - Cimbali <me@cimba.li>
+
+- Update to version v3.27.1
+  - BRIDGE-644: Recover from corrupted sync state file; force file
+    sync during write.
+
+-------------------------------------------------------------------
 Wed Sep  9 16:55:26 UTC 2026 - Cimbali <me@cimba.li>
 
 - Update to version v3.27.0
