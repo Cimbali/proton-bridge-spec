@@ -1,4 +1,10 @@
 -------------------------------------------------------------------
+Fri Nov 27 00:38:42 UTC 2026 - Cimbali <me@cimba.li>
+
+- Update to version v3.27.2
+  - BRIDGE-699: Added support for the oo7 keyring service.
+
+-------------------------------------------------------------------
 Wed Sep 30 12:42:53 UTC 2026 - Cimbali <me@cimba.li>
 
 - Update to version v3.27.1
